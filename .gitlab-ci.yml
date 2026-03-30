@@ -12,7 +12,8 @@ cache:
 pages:
   script:
     - npm run build
-    - rm -rf public          # Remove a pasta public antiga, se existir
+    - rm -rf public
+    - mkdir public
     - mv out/* public/       # Move TODO o conteúdo de out para public
   artifacts:
     paths:
