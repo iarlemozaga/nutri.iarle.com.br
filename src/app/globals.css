@@ -45,7 +45,7 @@ header {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    padding: 20px 0;
+    padding: 16px 0;
 }
 
 .logo {
@@ -197,7 +197,6 @@ header {
 /* Sections */
 section {
     padding: 100px 0;
-    /* Garante que a navegação por âncora não fique atrás do header fixo */
     scroll-margin-top: 90px;
 }
 .section-title {
@@ -400,7 +399,6 @@ footer {
 }
 
 /* ========== CORREÇÕES PARA MOBILE ========== */
-/* Ajuste para telas menores que 900px (tablets e celulares) */
 @media (max-width: 900px) {
     .contact-wrapper {
         grid-template-columns: 1fr;
@@ -409,7 +407,7 @@ footer {
         font-size: 2.8rem;
     }
     .navbar {
-        padding: 16px 0;
+        padding: 20px 0;  /* Aumenta altura do header no mobile */
     }
     .nav-links {
         display: none;
@@ -432,26 +430,28 @@ footer {
         border-bottom: 1px solid #2a2a2a;
     }
     .container {
-        padding: 0 24px;
+        padding: 0 20px;
     }
     .section-title {
         font-size: 2.2rem;
     }
-    /* Aumenta o padding-top da hero para compensar o header fixo */
+    /* Espaço extra no topo da hero para compensar header fixo */
     .hero {
-        padding-top: 100px;
+        padding-top: 140px;
     }
-    /* Ajusta o scroll-margin-top para seções */
     section {
-        scroll-margin-top: 80px;
+        scroll-margin-top: 100px;
     }
-    /* Header um pouco mais opaco no mobile para melhor contraste */
+    /* Header mais encorpado no mobile */
     header {
-        background: rgba(5, 5, 5, 0.9);
+        background: rgba(5, 5, 5, 0.95);
+        min-height: 70px;
+    }
+    .logo {
+        font-size: 1.6rem;
     }
 }
 
-/* Ajustes para celulares pequenos (até 550px) */
 @media (max-width: 550px) {
     .hero h1 {
         font-size: 2.2rem;
@@ -460,16 +460,22 @@ footer {
         flex-direction: column;
         align-items: flex-start;
     }
-    /* Aumenta ainda mais o padding-top em telas muito pequenas */
     .hero {
-        padding-top: 110px;
+        padding-top: 160px;
     }
     section {
-        scroll-margin-top: 70px;
+        scroll-margin-top: 110px;
     }
-}
-
-/* Para garantir que o conteúdo não fique escondido quando o menu sanduíche estiver aberto */
-body.menu-open {
-    overflow: hidden;
+    .navbar {
+        padding: 18px 0;
+    }
+    .logo {
+        font-size: 1.4rem;
+    }
+    .menu-btn {
+        font-size: 1.6rem;
+    }
+    header {
+        min-height: 65px;
+    }
 }
