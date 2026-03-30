@@ -12,7 +12,8 @@ cache:
 pages:
   script:
     - npm run build
-    - mv out public  # Move a pasta de saída (out) para a pasta que o GitLab Pages espera (public)
+    - rm -rf public          # Remove a pasta public antiga, se existir
+    - mv out/* public/       # Move TODO o conteúdo de out para public
   artifacts:
     paths:
       - public
