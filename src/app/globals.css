@@ -197,6 +197,8 @@ header {
 /* Sections */
 section {
     padding: 100px 0;
+    /* Garante que a navegação por âncora não fique atrás do header fixo */
+    scroll-margin-top: 90px;
 }
 .section-title {
     font-size: 2.8rem;
@@ -397,7 +399,8 @@ footer {
     color: #ff5e7e;
 }
 
-/* Responsive */
+/* ========== CORREÇÕES PARA MOBILE ========== */
+/* Ajuste para telas menores que 900px (tablets e celulares) */
 @media (max-width: 900px) {
     .contact-wrapper {
         grid-template-columns: 1fr;
@@ -434,7 +437,21 @@ footer {
     .section-title {
         font-size: 2.2rem;
     }
+    /* Aumenta o padding-top da hero para compensar o header fixo */
+    .hero {
+        padding-top: 100px;
+    }
+    /* Ajusta o scroll-margin-top para seções */
+    section {
+        scroll-margin-top: 80px;
+    }
+    /* Header um pouco mais opaco no mobile para melhor contraste */
+    header {
+        background: rgba(5, 5, 5, 0.9);
+    }
 }
+
+/* Ajustes para celulares pequenos (até 550px) */
 @media (max-width: 550px) {
     .hero h1 {
         font-size: 2.2rem;
@@ -443,4 +460,16 @@ footer {
         flex-direction: column;
         align-items: flex-start;
     }
+    /* Aumenta ainda mais o padding-top em telas muito pequenas */
+    .hero {
+        padding-top: 110px;
+    }
+    section {
+        scroll-margin-top: 70px;
+    }
+}
+
+/* Para garantir que o conteúdo não fique escondido quando o menu sanduíche estiver aberto */
+body.menu-open {
+    overflow: hidden;
 }
