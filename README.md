@@ -1,1 +1,0 @@
-This website was mostly created with AI assistance.
