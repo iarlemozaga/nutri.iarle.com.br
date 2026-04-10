@@ -231,7 +231,7 @@ section {
 }
 
 /* Grids */
-.services-grid, .portfolio-grid, .team-grid {
+.services-grid, .portfolio-grid, .feedbacks-grid {
     gap: var(--space-lg);
 }
 .services-grid {

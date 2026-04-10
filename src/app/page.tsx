@@ -29,7 +29,7 @@ export default function Home() {
         gsap.to(".shape-3", { x: 20, y: 25, duration: 10, repeat: -1, yoyo: true });
 
         // Scroll reveals
-        const fadeElements = [".service-card", ".portfolio-item", ".team-member", ".contact-wrapper"];
+        const fadeElements = [".service-card", ".portfolio-item", ".feedbacks-member", ".contact-wrapper"];
         fadeElements.forEach(selector => {
             gsap.fromTo(selector,
                         { opacity: 0, y: 50 },
@@ -82,7 +82,7 @@ export default function Home() {
         <Hero />
         <Services />
      {/*<Portfolio />*/}
-        <Team />
+        <Feedbacks />
         <Contact />
         <Footer />
         </main>
