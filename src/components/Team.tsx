@@ -1,6 +1,6 @@
 import { FaUserAstronaut, FaLaptopCode, FaDiceD6, FaChalkboardUser } from "react-icons/fa6";
 
-const team = [
+const feedbacks = [
     { name: "Teste1", role: "Creative Director", bio: "15+ years pushing creative boundaries, ex-London & São Paulo.", icon: FaUserAstronaut },
 { name: "Teste2", role: "Tech Lead", bio: "Full-stack architect, WebGL & animation enthusiast.", icon: FaLaptopCode },
 { name: "Test3", role: "Motion Director", bio: "Cinema 4D & After Effects wizard, award-winning short films.", icon: FaDiceD6 },
@@ -9,17 +9,17 @@ const team = [
 
 export default function Team() {
     return (
-        <section id="team">
+        <section id="feedbacks">
         <div className="container">
-        <h2 className="section-title">The minds behind</h2>
-        <div className="section-sub">A multidisciplinary crew obsessed with craft.</div>
-        <div className="team-grid">
-        {team.map((m, idx) => (
-            <div key={idx} className="team-member">
+        <h2 className="section-title">Depoimentos</h2>
+        <div className="section-sub">A prova do que funciona .</div>
+        <div className="feedbacks-grid">
+        {feedbacks.map((m, idx) => (
+            <div key={idx} className="feedbacks-member">
             <div className="member-avatar"><m.icon /></div>
             <h3>{m.name}</h3>
-            <div className="team-role">{m.role}</div>
-            <p className="team-bio">{m.bio}</p>
+            <div className="feedbacks-role">{m.role}</div>
+            <p className="feedbacks-bio">{m.bio}</p>
             </div>
         ))}
         </div>

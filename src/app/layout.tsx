@@ -6,7 +6,7 @@ const inter = Inter({ subsets: ["latin"], variable: "--font-inter" });
 
 export const metadata: Metadata = {
     title: "Iarle Nutricionista",
-    description: "We create digital experiences that resonate. Creative agency focused on brand identity, web development, and motion design.",
+    description: "Emagrecimento com método e estratégia,ciência aplicada à rotina real.",
 };
 
 export default function RootLayout({
