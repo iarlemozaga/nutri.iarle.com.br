@@ -1,6 +1,5 @@
 "use client";
 
-import { useState } from "react";
 import { FaEnvelope, FaPhoneAlt, FaMapMarkerAlt, FaPaperPlane, FaInstagram, FaBehance, FaLinkedinIn } from "react-icons/fa";
 
 export default function Contact() {
@@ -11,7 +10,10 @@ export default function Contact() {
         <div className="container">
         <div className="contact-wrapper">
         <div className="contact-info">
-        <h3>Cansado(a) <br />de se <span style={{ color: "#ff5e7e" }}>frustrar?</span>.</h3>
+        <h3>
+        Cansado(a) <br />
+        de se <span style={{ color: "#ff5e7e" }}>frustrar?</span>
+        </h3>
         <p>Vamos juntos com base em estratégia e sem restrições atingir seus resultados.</p>
         <div className="contact-details">
         <p><FaEnvelope /> 🌿 Planos alimentares personalizados</p>
@@ -23,9 +25,15 @@ export default function Contact() {
         <a href="#"><FaBehance /></a>
         <a href="#"><FaLinkedinIn /></a>
         </div>
-        <button onClick={() => window.open(meuLinkWhatsApp, "_blank")} className="btn-submit">Entre em contato! <FaPaperPlane />
-        </div>
-        </div>
+        <button
+        onClick={() => window.open(meuLinkWhatsApp, "_blank")}
+        className="btn-submit"
+        >
+        Entre em contato! <FaPaperPlane />
+        </button>
+        </div>  {/* fecha contact-info */}
+        </div>      {/* fecha contact-wrapper */}
+        </div>          {/* fecha container */}
         </section>
     );
 }
