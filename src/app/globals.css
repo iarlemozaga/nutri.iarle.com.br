@@ -71,7 +71,7 @@ header {
   font-size: clamp(1.4rem, 5vw, 1.9rem);
   font-weight: 800;
   letter-spacing: -0.02em;
-  background: linear-gradient(135deg, #ffffff, #ff9a9e);
+  background: linear-gradient(135deg, #ffffff, #55ff7f);
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
@@ -169,7 +169,7 @@ header {
   color: #0a0a0a;
 }
 .btn-primary:hover {
-  background: #ff3f64;
+  background: #005500;
   transform: scale(1.02);
   box-shadow: 0 10px 20px -5px rgba(255, 94, 126, 0.4);
 }
