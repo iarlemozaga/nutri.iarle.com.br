@@ -300,12 +300,12 @@ section {
 }
 
 /* Team */
-.team-grid {
+.feedbacks-grid {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
     gap: var(--space-xl);
 }
-.team-member {
+.feedbacks-member {
     text-align: center;
     background: #0c0c0c;
     border-radius: 40px;
@@ -325,17 +325,17 @@ section {
     color: #ff5e7e;
     border: 2px solid rgba(255,94,126,0.3);
 }
-.team-member h3 {
+.feedbacks-member h3 {
     font-size: clamp(1.2rem, 4vw, 1.5rem);
     margin-bottom: var(--space-xs);
 }
-.team-role {
+.feedbacks-role {
     color: #ff5e7e;
     font-weight: 500;
     margin-bottom: var(--space-sm);
     font-size: clamp(0.85rem, 2.5vw, 1rem);
 }
-.team-bio {
+.feedbacks-bio {
     color: #aaa;
     font-size: clamp(0.8rem, 2.5vw, 0.9rem);
 }
