@@ -4,13 +4,7 @@ import { useState } from "react";
 import { FaEnvelope, FaPhoneAlt, FaMapMarkerAlt, FaPaperPlane, FaInstagram, FaBehance, FaLinkedinIn } from "react-icons/fa";
 
 export default function Contact() {
-    const [formData, setFormData] = useState({ name: "", email: "", message: "" });
-
-    const handleSubmit = (e: React.FormEvent) => {
-        e.preventDefault();
-        alert("✨ Obrigado! Sua mensagem foi enviada. We'll be in touch soon.");
-        setFormData({ name: "", email: "", message: "" });
-    };
+    const meuLinkWhatsApp = "https://contato.iarle.com.br";
 
     return (
         <section id="contact">
@@ -29,8 +23,7 @@ export default function Contact() {
         <a href="#"><FaBehance /></a>
         <a href="#"><FaLinkedinIn /></a>
         </div>
-        <button type="submit" className="btn-submit">Send message <FaPaperPlane /></button>
-        </form>
+        <button onClick={() => window.open(meuLinkWhatsApp, "_blank")} className="btn-submit">Entre em contato! <FaPaperPlane />
         </div>
         </div>
         </section>
