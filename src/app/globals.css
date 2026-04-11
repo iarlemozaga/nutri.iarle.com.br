@@ -122,7 +122,7 @@ header {
 }
 .hero-badge {
   display: inline-block;
-  background: rgba(255, 94, 126, 0.15);
+  background: rgba(0, 85, 0);
   padding: var(--space-xs) var(--space-sm);
   border-radius: 40px;
   font-size: clamp(0.75rem, 3vw, 0.85rem);
