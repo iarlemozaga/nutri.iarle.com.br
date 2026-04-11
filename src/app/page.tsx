@@ -81,7 +81,7 @@ export default function Home() {
         <Header />
         <Hero />
         <Services />
-        <Portfolio />
+        <Sobre />
         <Feedbacks />
         <Contact />
         <Footer />
