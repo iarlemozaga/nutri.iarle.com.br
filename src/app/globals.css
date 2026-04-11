@@ -171,7 +171,7 @@ header {
 .btn-primary:hover {
   background: #005500;
   transform: scale(1.02);
-  box-shadow: 0 10px 20px -5px rgba(255, 94, 126, 0.4);
+  box-shadow: 0 10px 20px -5px rgba(0, 85, 0);
 }
 .btn-outline {
   background: transparent;
@@ -252,7 +252,7 @@ section {
 }
 .service-card:hover {
   transform: translateY(-8px);
-  border-color: rgba(255, 94, 126, 0.3);
+  border-color: rgba(0, 85, 0);
   background: rgba(30, 30, 40, 0.8);
 }
 .service-icon {
@@ -326,7 +326,7 @@ section {
   justify-content: center;
   font-size: clamp(2rem, 7vw, 3.2rem);
   color: #00aa00;
-  border: 2px solid rgba(255, 94, 126, 0.3);
+  border: 2px solid rgba(0, 85, 0);
 }
 .feedbacks-member h3 {
   font-size: clamp(1.2rem, 4vw, 1.5rem);
