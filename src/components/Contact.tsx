@@ -19,8 +19,8 @@ export default function Contact() {
         <div className="contact-wrapper">
           <div className="contact-info">
             <h3>
-              Cansado(a) <br />
-              de se <span style={{ color: "#00aa00" }}>frustrar?</span>
+              Pare de tentar.<br />
+              Comece a aplicar estratégia <span style={{ color: "#00aa00" }}>agora</span>
             </h3>
             <p>
               Vamos juntos com base em estratégia e sem restrições atingir seus
