@@ -4,10 +4,10 @@ export default function Sobre() {
         <div className="container">
         <div className="sobre-wrapper">
         <div className="sobre-foto">
-        <img src="https://gitlab.com/iarlemozaga/links.iarle.com.br/-/raw/e7a2cd24abeb79d3bbef9bc9dc7a57b6c94197e1/avatar.jpg" alt="Sua foto" />
+        <img src="sobreavatar.png" alt="Sua foto" />
         </div>
         <div className="sobre-texto">
-        <h2 className="section-title">Sobre mim</h2>
+        <h2 className="section-title">Quem é Iarle?</h2>
         <p className="sobre-descricao">
         Nutricionista com pós-graduação em nutrição clínica hospitalar e ambulatorial, com foco em emagrecimento baseado em estratégia, ciência e aplicação na rotina real.
         </p>
