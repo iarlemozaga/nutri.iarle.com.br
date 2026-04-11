@@ -2,9 +2,9 @@ import { FaUserAstronaut, FaLaptopCode, FaDiceD6, FaChalkboardUser } from "react
 
 const feedbacks = [
     { name: "Paciente 1", role: "⭐⭐⭐⭐⭐", bio: "Sempre tentei emagrecer com dieta pronta e nunca dava certo. Com o Iarle foi diferente, ele ajustou tudo pra minha rotina, sem radicalismo. Hoje consigo seguir sem sofrimento e finalmente estou tendo resultado de verdade.", icon: FaUserAstronaut },
-{ name: "Paciente 2", role: "⭐⭐⭐⭐⭐", bio: "Já treinava há anos, mas não via evolução no shape. O acompanhamento trouxe estratégia de verdade, principalmente na alimentação. Comecei a entender o que fazer e os resultados vieram de forma muito mais consistente.", icon: FaLaptopCode },
-{ name: "Paciente 3", role: "⭐⭐⭐⭐⭐", bio: "O que mais me surpreendeu foi a forma como ele conduz o processo. Não é só dieta, é estratégia e organização da rotina. Isso fez com que eu finalmente conseguisse manter constância, coisa que nunca tinha conseguido antes.", icon: FaDiceD6 },
-{ name: "Paciente 4", role: "⭐⭐⭐⭐⭐", bio: "Eu já tinha tentado várias vezes emagrecer e sempre acabava desistindo. O diferencial foi que o Iarle não passou algo impossível de seguir. Ele ajustou tudo pra minha realidade e isso fez com que eu finalmente conseguisse manter consistência.", icon: FaChalkboardUser },
+{ name: "Paciente 2", role: "⭐⭐⭐⭐⭐", bio: "Já treinava há anos, mas não via evolução no shape. O acompanhamento trouxe estratégia de verdade, principalmente na alimentação. Comecei a entender o que fazer e os resultados vieram de forma muito mais consistente.", icon: FaUserAstronaut },
+{ name: "Paciente 3", role: "⭐⭐⭐⭐⭐", bio: "O que mais me surpreendeu foi a forma como ele conduz o processo. Não é só dieta, é estratégia e organização da rotina. Isso fez com que eu finalmente conseguisse manter constância, coisa que nunca tinha conseguido antes.", icon: FaUserAstronaut },
+{ name: "Paciente 4", role: "⭐⭐⭐⭐⭐", bio: "Eu já tinha tentado várias vezes emagrecer e sempre acabava desistindo. O diferencial foi que o Iarle não passou algo impossível de seguir. Ele ajustou tudo pra minha realidade e isso fez com que eu finalmente conseguisse manter consistência.", icon: FaUserAstronaut },
 ];
 
 export default function Team() {

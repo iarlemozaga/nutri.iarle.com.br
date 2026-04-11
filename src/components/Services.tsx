@@ -1,10 +1,10 @@
-import { FaPaintbrush, FaCode, FaChartLine, FaCube } from "react-icons/fa6";
+import { FaUserDoctor, FaClipboardList, FaChartLine, FaMobileScreenButton } from "react-icons/fa6";
 
 const services = [
-    { icon: FaPaintbrush, title: "Consulta completa", desc: "Avaliação estratégica e individualizada, considerando sua rotina, histórico e objetivos para estruturar um plano realmente aplicável no dia a dia." },
-{ icon: FaCode, title: "Prescrição imediata", desc: "Entrega de estratégia alimentar personalizada, baseada em ciência e adaptada à sua realidade, já pronta para aplicação após a consulta." },
+    { icon: FaUserDoctor, title: "Consulta completa", desc: "Avaliação estratégica e individualizada, considerando sua rotina, histórico e objetivos para estruturar um plano realmente aplicável no dia a dia." },
+{ icon: FaClipboardList, title: "Prescrição imediata", desc: "Entrega de estratégia alimentar personalizada, baseada em ciência e adaptada à sua realidade, já pronta para aplicação após a consulta." },
 { icon: FaChartLine, title: "Acompanhamento semanal", desc: "Ajustes contínuos e direcionamento estratégico para manter consistência, corrigir falhas e garantir evolução ao longo do processo." },
-{ icon: FaCube, title: "Monitoramento remoto", desc: "Suporte e acompanhamento à distância para garantir aplicação do método na rotina, com ajustes rápidos conforme sua evolução." },
+{ icon: FaMobileScreenButton, title: "Monitoramento remoto", desc: "Suporte e acompanhamento à distância para garantir aplicação do método na rotina, com ajustes rápidos conforme sua evolução." },
 ];
 
 export default function Services() {

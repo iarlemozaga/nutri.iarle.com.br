@@ -23,7 +23,7 @@ export default function Contact() {
               Comece a aplicar estratégia <span style={{ color: "#00aa00" }}>agora</span>
             </h3>
             <p>
-              Vamos juntos com base em estratégia e sem restrições atingir seus
+              Vamos juntos com base em estratégia e sem sofrimento atingir seus
               resultados.
             </p>
             <div className="contact-details">
