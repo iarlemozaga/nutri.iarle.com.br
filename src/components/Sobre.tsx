@@ -4,7 +4,7 @@ export default function Sobre() {
         <div className="container">
         <div className="sobre-wrapper">
         <div className="sobre-foto">
-        <img src="/sobreavatar.png" alt="Sua foto" />
+        <img src="https://gitlab.com/iarlemozaga/nutri.iarle.com.br/-/raw/main/sobreavatar.png" alt="Foto de Iarle" />
         </div>
         <div className="sobre-texto">
         <h2 className="section-title">Quem é Iarle?</h2>
