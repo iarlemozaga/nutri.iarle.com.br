@@ -424,6 +424,48 @@ footer {
   color: #00aa00;
 }
 
+/* Sobre */
+.sobre-wrapper {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 50px;
+  align-items: center;
+}
+
+.sobre-foto img {
+  width: 100%;
+  border-radius: 32px;
+  object-fit: cover;
+  box-shadow: 0 20px 35px -10px rgba(0,0,0,0.5);
+}
+
+.sobre-descricao {
+  color: #b0b0b0;
+  line-height: 1.6;
+  margin-bottom: 24px;
+  font-size: 1.05rem;
+}
+
+.sobre-cta {
+  margin-top: 32px;
+}
+
+/* Responsivo para celular */
+@media (max-width: 900px) {
+  .sobre-wrapper {
+    grid-template-columns: 1fr;
+    gap: 30px;
+    text-align: center;
+  }
+  .sobre-foto {
+    max-width: 280px;
+    margin: 0 auto;
+  }
+  .sobre-cta {
+    text-align: center;
+  }
+}
+
 /* Menu mobile (sem fixos, usa as variáveis) */
 @media (max-width: 900px) {
   .nav-links {

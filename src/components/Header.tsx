@@ -29,6 +29,11 @@ export default function Header() {
             </a>
           </li>
           <li>
+          <a href="sobre" onClick={(e) => handleLinkClick(e, "sobre")}>
+          Sobre
+          </a>
+          </li>
+          <li>
             <a href="#services" onClick={(e) => handleLinkClick(e, "services")}>
               Planos
             </a>
