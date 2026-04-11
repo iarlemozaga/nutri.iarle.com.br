@@ -5,10 +5,9 @@ export default function Footer() {
         <footer>
         <div className="container">
         <div className="social-icons">
-        <a href="#"><FaTwitter /></a>
-        <a href="#"><FaInstagram /></a>
-        <a href="#"><FaDribbble /></a>
-        <a href="#"><FaGithub /></a>
+        <a href="https://instagram.com/iarle.nutri"><FaInstagram /></a>
+        <a href="https://links.iarle.com.br"><FaDribbble /></a>
+        <a href="https://gitlab.com/iarlemozaga/nutri.iarle.com.br"><FaGithub /></a>
         </div>
         <p>© 2026 Iarle Nutricionista</p>
         </div>

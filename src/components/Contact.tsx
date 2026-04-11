@@ -41,13 +41,10 @@ export default function Contact() {
               className="social-icons"
               style={{ justifyContent: "flex-start" }}
             >
-              <a href="#">
+              <a href="https://instagram.com/iarle.nutri">
                 <FaInstagram />
               </a>
-              <a href="#">
-                <FaBehance />
-              </a>
-              <a href="#">
+              <a href="https://linkedin.com/in/iarlemozaga">
                 <FaLinkedinIn />
               </a>
             </div>
