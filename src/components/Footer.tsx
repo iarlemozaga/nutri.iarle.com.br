@@ -9,7 +9,7 @@ export default function Footer() {
         <a href="https://links.iarle.com.br"><FaDribbble /></a>
         <a href="https://gitlab.com/iarlemozaga/nutri.iarle.com.br"><FaGithub /></a>
         </div>
-        <p>© 2026 Iarle Nutricionista</p>
+        <p>© 2026 Iarle Nutricionista. Todos os direitos reservados</p>
         </div>
         </footer>
     );
